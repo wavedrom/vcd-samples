@@ -1,0 +1,1592 @@
+
+/tmp/neorv32/sw/example/hello_world/main.elf:     file format elf32-littleriscv
+/tmp/neorv32/sw/example/hello_world/main.elf
+architecture: riscv:rv32, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00000000
+
+Program Header:
+0x70000003 off    0x00001c61 vaddr 0x00000000 paddr 0x00000000 align 2**0
+         filesz 0x0000004f memsz 0x00000000 flags r--
+    LOAD off    0x00001000 vaddr 0x00000000 paddr 0x00000000 align 2**12
+         filesz 0x00000c3c memsz 0x00000c3c flags r-x
+    LOAD off    0x00000000 vaddr 0x80000000 paddr 0x00000c3c align 2**12
+         filesz 0x00000000 memsz 0x00000100 flags rw-
+   STACK off    0x00000000 vaddr 0x00000000 paddr 0x00000000 align 2**4
+         filesz 0x00000000 memsz 0x00000000 flags rw-
+
+Sections:
+Idx Name              Size      VMA       LMA       File off  Algn  Flags
+  0 .text             000007d8  00000000  00000000  00001000  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .rodata           00000464  000007d8  000007d8  000017d8  2**2  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .data             00000000  80000000  80000000  00001c3c  2**2  CONTENTS, ALLOC, LOAD, DATA
+  3 .bss              00000100  80000000  00000c3c  00002000  2**2  ALLOC
+  4 .heap             00000000  80000100  80000100  00001c3c  2**2  CONTENTS
+  5 .comment          00000025  00000000  00000000  00001c3c  2**0  CONTENTS, READONLY
+  6 .riscv.attributes 0000004f  00000000  00000000  00001c61  2**0  CONTENTS, READONLY
+  7 .debug_aranges    00000168  00000000  00000000  00001cb0  2**3  CONTENTS, READONLY, DEBUGGING, OCTETS
+  8 .debug_info       00004098  00000000  00000000  00001e18  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+  9 .debug_abbrev     00000b58  00000000  00000000  00005eb0  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 10 .debug_line       00003844  00000000  00000000  00006a08  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 11 .debug_frame      0000042c  00000000  00000000  0000a24c  2**2  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 12 .debug_str        000022a9  00000000  00000000  0000a678  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 13 .debug_loc        00001889  00000000  00000000  0000c921  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 14 .debug_ranges     000001e8  00000000  00000000  0000e1aa  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+SYMBOL TABLE:
+00000000 l    d  .text	00000000 .text
+000007d8 l    d  .rodata	00000000 .rodata
+80000000 l    d  .data	00000000 .data
+80000000 l    d  .bss	00000000 .bss
+80000100 l    d  .heap	00000000 .heap
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .riscv.attributes	00000000 .riscv.attributes
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 crt0.S
+00000084 l       .text	00000000 __crt0_smp_check
+000000c8 l       .text	00000000 __crt0_smp_primary
+00000088 l       .text	00000000 __crt0_smp_setup
+000000a4 l       .text	00000000 __crt0_smp_wakeup
+0000009c l       .text	00000000 __crt0_smp_sleep
+00000116 l       .text	00000000 __crt0_main_entry
+000000c8 l       .text	00000000 __crt0_data_copy
+000000de l       .text	00000000 __crt0_data_copy_end
+000000d0 l       .text	00000000 __crt0_data_copy_loop
+000000de l       .text	00000000 __crt0_bss_clear
+000000ec l       .text	00000000 __crt0_bss_clear_end
+000000e2 l       .text	00000000 __crt0_bss_clear_loop
+000000ec l       .text	00000000 __crt0_constructors_primary
+000000fc l       .text	00000000 __crt0_constructors
+0000010e l       .text	00000000 __crt0_constructors_end
+00000100 l       .text	00000000 __crt0_constructors_loop
+0000010e l       .text	00000000 __crt0_main_primary
+0000013e l       .text	00000000 __crt0_destructors_primary
+00000164 l       .text	00000000 __crt0_destructors_end
+00000154 l       .text	00000000 __crt0_destructors_loop
+00000164 l       .text	00000000 __crt0_halting
+00000000 l    df *ABS*	00000000 main.c
+00000000 l    df *ABS*	00000000 neorv32_aux.c
+00000000 l    df *ABS*	00000000 neorv32_rte.c
+00000258 l     F .text	000000d0 __neorv32_rte_core
+80000000 l     O .bss	00000100 __neorv32_rte_vector_lut
+0000032a l     F .text	00000062 __neorv32_rte_puth
+0000038c l     F .text	00000020 __neorv32_rte_puts
+000003ac l     F .text	0000021c __neorv32_rte_panic
+00000494 l       .text	00000000 __neorv32_rte_panic_halt
+00000000 l    df *ABS*	00000000 neorv32_uart.c
+00000000 l    df *ABS*	00000000 memcpy.c
+000007d8 l       .text	00000000 __fini_array_end
+000007d8 l       .text	00000000 __fini_array_start
+000007d8 l       .text	00000000 __init_array_end
+000007d8 l       .text	00000000 __init_array_start
+80000800 g       .data	00000000 __global_pointer$
+000001ac g     F .text	000000ac neorv32_aux_print_logo
+000006a6 g     F .text	0000003c neorv32_uart_puts
+00000000 g       *ABS*	00000000 __neorv32_rom_base
+80000000 g       .data	00000000 __crt0_copy_data_dst_begin
+80000100 g       .bss	00000000 __crt0_bss_end
+0000016a g       .text	00000000 __crt0_halt_primary
+00000c3c g       *ABS*	00000000 __crt0_copy_data_src_begin
+0000016c g       .text	00000000 __crt0_halt
+000006e2 g     F .text	000000f4 memcpy
+80000000 g       *ABS*	00000000 __neorv32_ram_base
+00000648 g     F .text	00000050 neorv32_uart_setup
+00000126 g       .text	00000000 __crt0_main_exit
+80000000 g       .data	00000000 __crt0_copy_data_dst_end
+000005c8 g     F .text	00000056 neorv32_rte_setup
+00000000 g     F .text	00000000 _start
+80002000 g       .bss	00000000 __crt0_stack_top
+00000174 g       .text	00000000 __crt0_panic
+0000017e g     F .text	0000002e main
+00000000 g       *ABS*	00000000 __neorv32_heap_size
+0000061e g     F .text	0000002a neorv32_uart_available
+80000100 g       .heap	00000000 __heap_end
+00004000 g       *ABS*	00000000 __neorv32_rom_size
+80000100 g       .heap	00000000 __heap_start
+00000698 g     F .text	0000000e neorv32_uart_putc
+80000000 g       .bss	00000000 __crt0_bss_start
+00000000 g       .text	00000000 __crt0_entry
+00002000 g       *ABS*	00000000 __neorv32_ram_size
+
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+_start():
+/tmp/neorv32/sw/example/hello_world/crt0.S:28
+   0:	f14020f3          	csrr	ra,mhartid
+/tmp/neorv32/sw/example/hello_world/crt0.S:30
+   4:	80002217          	auipc	tp,0x80002
+   8:	ffc20213          	addi	tp,tp,-4 # 80002000 <__crt0_stack_top>
+/tmp/neorv32/sw/example/hello_world/crt0.S:31
+   c:	ff027113          	andi	sp,tp,-16
+/tmp/neorv32/sw/example/hello_world/crt0.S:32
+  10:	80000197          	auipc	gp,0x80000
+  14:	7f018193          	addi	gp,gp,2032 # 80000800 <__global_pointer$>
+/tmp/neorv32/sw/example/hello_world/crt0.S:34
+  18:	000022b7          	lui	t0,0x2
+  1c:	80028293          	addi	t0,t0,-2048 # 1800 <__crt0_copy_data_src_begin+0xbc4>
+/tmp/neorv32/sw/example/hello_world/crt0.S:35
+  20:	30029073          	csrw	mstatus,t0
+/tmp/neorv32/sw/example/hello_world/crt0.S:36
+  24:	00000317          	auipc	t1,0x0
+  28:	15030313          	addi	t1,t1,336 # 174 <__crt0_panic>
+/tmp/neorv32/sw/example/hello_world/crt0.S:37
+  2c:	30531073          	csrw	mtvec,t1
+/tmp/neorv32/sw/example/hello_world/crt0.S:38
+  30:	30401073          	csrw	mie,zero
+/tmp/neorv32/sw/example/hello_world/crt0.S:40
+  34:	00001397          	auipc	t2,0x1
+  38:	c0838393          	addi	t2,t2,-1016 # c3c <__crt0_copy_data_src_begin>
+/tmp/neorv32/sw/example/hello_world/crt0.S:41
+  3c:	80000417          	auipc	s0,0x80000
+  40:	fc440413          	addi	s0,s0,-60 # 80000000 <__neorv32_rte_vector_lut>
+/tmp/neorv32/sw/example/hello_world/crt0.S:42
+  44:	80000497          	auipc	s1,0x80000
+  48:	fbc48493          	addi	s1,s1,-68 # 80000000 <__neorv32_rte_vector_lut>
+/tmp/neorv32/sw/example/hello_world/crt0.S:43
+  4c:	80000517          	auipc	a0,0x80000
+  50:	fb450513          	addi	a0,a0,-76 # 80000000 <__neorv32_rte_vector_lut>
+/tmp/neorv32/sw/example/hello_world/crt0.S:44
+  54:	80000597          	auipc	a1,0x80000
+  58:	0ac58593          	addi	a1,a1,172 # 80000100 <__crt0_bss_end>
+/tmp/neorv32/sw/example/hello_world/crt0.S:48
+  5c:	4601                	li	a2,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:49
+  5e:	4681                	li	a3,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:50
+  60:	4701                	li	a4,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:51
+  62:	4781                	li	a5,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:53
+  64:	4801                	li	a6,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:54
+  66:	4881                	li	a7,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:55
+  68:	4901                	li	s2,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:56
+  6a:	4981                	li	s3,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:57
+  6c:	4a01                	li	s4,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:58
+  6e:	4a81                	li	s5,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:59
+  70:	4b01                	li	s6,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:60
+  72:	4b81                	li	s7,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:61
+  74:	4c01                	li	s8,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:62
+  76:	4c81                	li	s9,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:63
+  78:	4d01                	li	s10,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:64
+  7a:	4d81                	li	s11,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:65
+  7c:	4e01                	li	t3,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:66
+  7e:	4e81                	li	t4,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:67
+  80:	4f01                	li	t5,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:68
+  82:	4f81                	li	t6,0
+
+00000084 <__crt0_smp_check>:
+__crt0_smp_check():
+/tmp/neorv32/sw/example/hello_world/crt0.S:75
+  84:	04008263          	beqz	ra,c8 <__crt0_data_copy>
+
+00000088 <__crt0_smp_setup>:
+__crt0_smp_setup():
+/tmp/neorv32/sw/example/hello_world/crt0.S:79
+  88:	00000797          	auipc	a5,0x0
+  8c:	01c78793          	addi	a5,a5,28 # a4 <__crt0_smp_wakeup>
+/tmp/neorv32/sw/example/hello_world/crt0.S:80
+  90:	30579073          	csrw	mtvec,a5
+/tmp/neorv32/sw/example/hello_world/crt0.S:81
+  94:	30445073          	csrwi	mie,8
+/tmp/neorv32/sw/example/hello_world/crt0.S:82
+  98:	30046073          	csrsi	mstatus,8
+
+0000009c <__crt0_smp_sleep>:
+__crt0_smp_sleep():
+/tmp/neorv32/sw/example/hello_world/crt0.S:86
+  9c:	10500073          	wfi
+/tmp/neorv32/sw/example/hello_world/crt0.S:87
+  a0:	bff5                	j	9c <__crt0_smp_sleep>
+  a2:	0001                	nop
+
+000000a4 <__crt0_smp_wakeup>:
+__crt0_smp_wakeup():
+/tmp/neorv32/sw/example/hello_world/crt0.S:92
+  a4:	00000797          	auipc	a5,0x0
+  a8:	0d078793          	addi	a5,a5,208 # 174 <__crt0_panic>
+/tmp/neorv32/sw/example/hello_world/crt0.S:93
+  ac:	30579073          	csrw	mtvec,a5
+/tmp/neorv32/sw/example/hello_world/crt0.S:94
+  b0:	30405073          	csrwi	mie,0
+/tmp/neorv32/sw/example/hello_world/crt0.S:96
+  b4:	fff44737          	lui	a4,0xfff44
+/tmp/neorv32/sw/example/hello_world/crt0.S:97
+  b8:	00872103          	lw	sp,8(a4) # fff44008 <__crt0_stack_top+0x7ff42008>
+/tmp/neorv32/sw/example/hello_world/crt0.S:98
+  bc:	4750                	lw	a2,12(a4)
+/tmp/neorv32/sw/example/hello_world/crt0.S:100
+  be:	fff40737          	lui	a4,0xfff40
+/tmp/neorv32/sw/example/hello_world/crt0.S:101
+  c2:	00072223          	sw	zero,4(a4) # fff40004 <__crt0_stack_top+0x7ff3e004>
+/tmp/neorv32/sw/example/hello_world/crt0.S:103
+  c6:	a881                	j	116 <__crt0_main_entry>
+
+000000c8 <__crt0_data_copy>:
+__crt0_smp_primary():
+/tmp/neorv32/sw/example/hello_world/crt0.S:111
+  c8:	00838b63          	beq	t2,s0,de <__crt0_bss_clear>
+/tmp/neorv32/sw/example/hello_world/crt0.S:112
+  cc:	00947963          	bgeu	s0,s1,de <__crt0_bss_clear>
+
+000000d0 <__crt0_data_copy_loop>:
+__crt0_data_copy_loop():
+/tmp/neorv32/sw/example/hello_world/crt0.S:115
+  d0:	0003a783          	lw	a5,0(t2)
+/tmp/neorv32/sw/example/hello_world/crt0.S:116
+  d4:	c01c                	sw	a5,0(s0)
+/tmp/neorv32/sw/example/hello_world/crt0.S:117
+  d6:	0391                	addi	t2,t2,4
+/tmp/neorv32/sw/example/hello_world/crt0.S:118
+  d8:	0411                	addi	s0,s0,4
+/tmp/neorv32/sw/example/hello_world/crt0.S:119
+  da:	fe946be3          	bltu	s0,s1,d0 <__crt0_data_copy_loop>
+
+000000de <__crt0_bss_clear>:
+__crt0_data_copy_end():
+/tmp/neorv32/sw/example/hello_world/crt0.S:126
+  de:	00b57763          	bgeu	a0,a1,ec <__crt0_bss_clear_end>
+
+000000e2 <__crt0_bss_clear_loop>:
+__crt0_bss_clear_loop():
+/tmp/neorv32/sw/example/hello_world/crt0.S:129
+  e2:	00052023          	sw	zero,0(a0)
+/tmp/neorv32/sw/example/hello_world/crt0.S:130
+  e6:	0511                	addi	a0,a0,4
+/tmp/neorv32/sw/example/hello_world/crt0.S:131
+  e8:	feb56de3          	bltu	a0,a1,e2 <__crt0_bss_clear_loop>
+
+000000ec <__crt0_bss_clear_end>:
+__crt0_bss_clear_end():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:142
+// (t0-t6, a0-a7, ra). Loop counters use s0/s1 (callee-saved), which are
+// preserved by the called functions according to the RISC-V calling convention.
+// ************************************************************************************************
+#ifndef MAKE_BOOTLOADER
+__crt0_constructors_primary:
+  la    x8, __init_array_start
+  ec:	00000417          	auipc	s0,0x0
+  f0:	6ec40413          	addi	s0,s0,1772 # 7d8 <__fini_array_end>
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:143
+  la    x9, __init_array_end
+  f4:	00000497          	auipc	s1,0x0
+  f8:	6e448493          	addi	s1,s1,1764 # 7d8 <__fini_array_end>
+
+000000fc <__crt0_constructors>:
+__crt0_constructors():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:146
+
+__crt0_constructors:
+  bgeu  x8, x9, __crt0_constructors_end  // skip if empty
+  fc:	00947963          	bgeu	s0,s1,10e <__crt0_constructors_end>
+
+00000100 <__crt0_constructors_loop>:
+__crt0_constructors_loop():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:149
+
+__crt0_constructors_loop:
+  lw    x1, 0(x8)
+ 100:	00042083          	lw	ra,0(s0)
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:150
+  jalr  x1, 0(x1) // call constructor function; put return address in ra
+ 104:	000080e7          	jalr	ra
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:151
+  addi  x8, x8, 4
+ 108:	0411                	addi	s0,s0,4
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:152
+  bltu  x8, x9, __crt0_constructors_loop
+ 10a:	fe946be3          	bltu	s0,s1,100 <__crt0_constructors_loop>
+
+0000010e <__crt0_constructors_end>:
+__crt0_constructors_end():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:160
+
+// ************************************************************************************************
+// Setup arguments and call main function.
+// ************************************************************************************************
+__crt0_main_primary:
+  la    x12, main         // primary core's (core0) entry point (#1169)
+ 10e:	00000617          	auipc	a2,0x0
+ 112:	07060613          	addi	a2,a2,112 # 17e <main>
+
+00000116 <__crt0_main_entry>:
+__crt0_main_entry():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:162
+__crt0_main_entry:
+  fence                   // synchronize loads/stores
+ 116:	0ff0000f          	fence
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:163
+  fence.i                 // synchronize instruction fetch
+ 11a:	0000100f          	fence.i
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:164
+  li    x10, 0            // x10 = a0 = argc = 0
+ 11e:	4501                	li	a0,0
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:165
+  li    x11, 0            // x11 = a1 = argv = 0
+ 120:	4581                	li	a1,0
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:166
+  jalr  x1, x12           // call actual main function
+ 122:	000600e7          	jalr	a2
+
+00000126 <__crt0_main_exit>:
+__crt0_main_exit():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:170
+
+.global __crt0_main_exit
+__crt0_main_exit:         // main's "return" and "exit" will arrive here
+  csrci mstatus, 1 << 3   // disable machine-level interrupts
+ 126:	30047073          	csrci	mstatus,8
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:171
+  csrw  mie, zero         // disable all interrupt sources
+ 12a:	30401073          	csrw	mie,zero
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:172
+  la    x11, __crt0_panic // re-install default crt0 trap handler
+ 12e:	00000597          	auipc	a1,0x0
+ 132:	04658593          	addi	a1,a1,70 # 174 <__crt0_panic>
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:173
+  csrw  mtvec, x11
+ 136:	30559073          	csrw	mtvec,a1
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:174
+  csrw  mscratch, x10     // backup main's return code to mscratch (for debugger or destructors)
+ 13a:	34051073          	csrw	mscratch,a0
+
+0000013e <__crt0_destructors_primary>:
+__crt0_destructors_primary():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:184
+// (t0-t6, a0-a7, ra). Loop counters use s0/s1 (callee-saved), which are
+// preserved by the called functions according to the RISC-V calling convention.
+// ************************************************************************************************
+#ifndef MAKE_BOOTLOADER
+__crt0_destructors_primary:
+  csrr  x8, mhartid
+ 13e:	f1402473          	csrr	s0,mhartid
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:185
+  bnez  x8, __crt0_destructors_end // execute destructors only on core 0
+ 142:	e00d                	bnez	s0,164 <__crt0_destructors_end>
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:187
+
+  la    x8, __fini_array_end       // execute destructors in REVERSE order
+ 144:	00000417          	auipc	s0,0x0
+ 148:	69440413          	addi	s0,s0,1684 # 7d8 <__fini_array_end>
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:188
+  la    x9, __fini_array_start
+ 14c:	00000497          	auipc	s1,0x0
+ 150:	68c48493          	addi	s1,s1,1676 # 7d8 <__fini_array_end>
+
+00000154 <__crt0_destructors_loop>:
+__crt0_destructors_loop():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:191
+
+__crt0_destructors_loop:
+  beq   x8, x9, __crt0_destructors_end
+ 154:	00940863          	beq	s0,s1,164 <__crt0_destructors_end>
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:192
+  addi  x8, x8, -4
+ 158:	1471                	addi	s0,s0,-4
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:193
+  lw    x5, 0(x8)
+ 15a:	00042283          	lw	t0,0(s0)
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:194
+  jalr  x1, 0(x5)                  // call destructor function; put return address in ra
+ 15e:	000280e7          	jalr	t0
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:195
+  j     __crt0_destructors_loop
+ 162:	bfcd                	j	154 <__crt0_destructors_loop>
+
+00000164 <__crt0_destructors_end>:
+__crt0_destructors_end():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:205
+// ************************************************************************************************
+// Halt CPU. Bootloader should never return; if it does -> panic.
+// ************************************************************************************************
+#ifndef MAKE_BOOTLOADER
+__crt0_halting:
+  csrr x8, mhartid
+ 164:	f1402473          	csrr	s0,mhartid
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:206
+  bnez x8, __crt0_halt
+ 168:	e011                	bnez	s0,16c <__crt0_halt>
+
+0000016a <__crt0_halt_primary>:
+__crt0_halt_primary():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:210
+
+.global __crt0_halt_primary
+__crt0_halt_primary:
+  ebreak // main returned; try to transfer control to external debugger; otherwise -> panic
+ 16a:	9002                	ebreak
+
+0000016c <__crt0_halt>:
+__crt0_halt():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:214
+
+.global __crt0_halt
+__crt0_halt: // same code as trap handler but with different label/address to track origin
+  wfi
+ 16c:	10500073          	wfi
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:215
+  j __crt0_halt
+ 170:	bff5                	j	16c <__crt0_halt>
+ 172:	0001                	nop
+
+00000174 <__crt0_panic>:
+__crt0_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:225
+// ************************************************************************************************
+.balign 4     // trap handler has to be 32-bit aligned
+.option norvc // no compressed instruction to make this valid code on any platform configuration
+.global __crt0_panic
+__crt0_panic:
+  wfi
+ 174:	10500073          	wfi
+/tmp/neorv32/sw/example/hello_world/../../../sw/common/crt0.S:226
+  j __crt0_panic
+ 178:	ffdff06f          	j	174 <__crt0_panic>
+ 17c:	0001                	nop
+
+0000017e <main>:
+main():
+/tmp/neorv32/sw/example/hello_world/main.c:29
+/**********************************************************************//**
+ * Main function; prints stuff via UART.
+ * @note This program requires the UART interface to be synthesized.
+ * @return Irrelevant.
+ **************************************************************************/
+int main() {
+ 17e:	1141                	addi	sp,sp,-16
+ 180:	c606                	sw	ra,12(sp)
+/tmp/neorv32/sw/example/hello_world/main.c:33
+
+  // capture all exceptions and give debug info via UART
+  // this is not required, but keeps us safe
+  neorv32_rte_setup();
+ 182:	2199                	jal	5c8 <neorv32_rte_setup>
+/tmp/neorv32/sw/example/hello_world/main.c:36
+
+  // setup UART at default baud rate, no interrupts
+  neorv32_uart_setup(NEORV32_UART0, BAUD_RATE, UART_RX_IRQ_NONE, UART_TX_IRQ_NONE);
+ 184:	6595                	lui	a1,0x5
+ 186:	4681                	li	a3,0
+ 188:	4601                	li	a2,0
+ 18a:	b0058593          	addi	a1,a1,-1280 # 4b00 <__neorv32_rom_size+0xb00>
+ 18e:	fff50537          	lui	a0,0xfff50
+ 192:	295d                	jal	648 <neorv32_uart_setup>
+/tmp/neorv32/sw/example/hello_world/main.c:39
+
+  // print project logo via UART
+  neorv32_aux_print_logo();
+ 194:	2821                	jal	1ac <neorv32_aux_print_logo>
+/tmp/neorv32/sw/example/hello_world/main.c:42
+
+  // say hello
+  neorv32_uart0_puts("Hello world! :)\n");
+ 196:	fff50537          	lui	a0,0xfff50
+ 19a:	00000597          	auipc	a1,0x0
+ 19e:	63e58593          	addi	a1,a1,1598 # 7d8 <__fini_array_end>
+ 1a2:	2311                	jal	6a6 <neorv32_uart_puts>
+/tmp/neorv32/sw/example/hello_world/main.c:45
+
+  return 0;
+}
+ 1a4:	40b2                	lw	ra,12(sp)
+ 1a6:	4501                	li	a0,0
+ 1a8:	0141                	addi	sp,sp,16
+ 1aa:	8082                	ret
+
+000001ac <neorv32_aux_print_logo>:
+neorv32_aux_print_logo():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:546
+}
+
+/**********************************************************************//**
+ * Print project logo via UART0.
+ **************************************************************************/
+void neorv32_aux_print_logo(void) {
+ 1ac:	7135                	addi	sp,sp,-160
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:548
+
+  const uint16_t logo_c[9][7] = {
+ 1ae:	07e00613          	li	a2,126
+ 1b2:	00001597          	auipc	a1,0x1
+ 1b6:	96658593          	addi	a1,a1,-1690 # b18 <__fini_array_end+0x340>
+ 1ba:	850a                	mv	a0,sp
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:546
+void neorv32_aux_print_logo(void) {
+ 1bc:	cf06                	sw	ra,156(sp)
+ 1be:	cd22                	sw	s0,152(sp)
+ 1c0:	cb26                	sw	s1,148(sp)
+ 1c2:	c94a                	sw	s2,144(sp)
+ 1c4:	c74e                	sw	s3,140(sp)
+ 1c6:	c552                	sw	s4,136(sp)
+ 1c8:	c356                	sw	s5,132(sp)
+ 1ca:	c15a                	sw	s6,128(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:548
+  const uint16_t logo_c[9][7] = {
+ 1cc:	2b19                	jal	6e2 <memcpy>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:564
+
+  unsigned int x = 0, y = 0, z = 0;
+  uint16_t tmp = 0;
+  char c = 0;
+
+  if (neorv32_uart0_available() != 0) {
+ 1ce:	fff50537          	lui	a0,0xfff50
+ 1d2:	21b1                	jal	61e <neorv32_uart_available>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:564 (discriminator 1)
+ 1d4:	c925                	beqz	a0,244 <neorv32_aux_print_logo+0x98>
+ 1d6:	840a                	mv	s0,sp
+ 1d8:	07e10a93          	addi	s5,sp,126
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:567 (discriminator 1)
+    for (y=0; y<(sizeof(logo_c) / sizeof(logo_c[0])); y++) {
+      neorv32_uart0_puts("\n");
+      for (x=0; x<(sizeof(logo_c[0]) / sizeof(logo_c[0][0])); x++) {
+ 1dc:	4b1d                	li	s6,7
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:566
+      neorv32_uart0_puts("\n");
+ 1de:	00000597          	auipc	a1,0x0
+ 1e2:	60e58593          	addi	a1,a1,1550 # 7ec <__fini_array_end+0x14>
+ 1e6:	fff50537          	lui	a0,0xfff50
+ 1ea:	2975                	jal	6a6 <neorv32_uart_puts>
+ 1ec:	89a2                	mv	s3,s0
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:567
+      for (x=0; x<(sizeof(logo_c[0]) / sizeof(logo_c[0][0])); x++) {
+ 1ee:	4901                	li	s2,0
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:568
+        tmp = logo_c[y][x];
+ 1f0:	0009d483          	lhu	s1,0(s3)
+ 1f4:	4a41                	li	s4,16
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:571
+        for (z=0; z<(sizeof(logo_c[0][0])*8); z++){
+          c = ' ';
+          if (((int16_t)tmp) < 0) { // check MSB
+ 1f6:	01049593          	slli	a1,s1,0x10
+ 1fa:	85c1                	srai	a1,a1,0x10
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:570
+          c = ' ';
+ 1fc:	85fd                	srai	a1,a1,0x1f
+ 1fe:	898d                	andi	a1,a1,3
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:575
+            c = '#';
+          }
+          neorv32_uart0_putc(c);
+          tmp <<= 1;
+ 200:	0486                	slli	s1,s1,0x1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:574
+          neorv32_uart0_putc(c);
+ 202:	02058593          	addi	a1,a1,32
+ 206:	fff50537          	lui	a0,0xfff50
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:575
+          tmp <<= 1;
+ 20a:	04c2                	slli	s1,s1,0x10
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:569 (discriminator 1)
+        for (z=0; z<(sizeof(logo_c[0][0])*8); z++){
+ 20c:	1a7d                	addi	s4,s4,-1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:574
+          neorv32_uart0_putc(c);
+ 20e:	2169                	jal	698 <neorv32_uart_putc>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:575
+          tmp <<= 1;
+ 210:	80c1                	srli	s1,s1,0x10
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:569 (discriminator 1)
+        for (z=0; z<(sizeof(logo_c[0][0])*8); z++){
+ 212:	fe0a12e3          	bnez	s4,1f6 <neorv32_aux_print_logo+0x4a>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:567 (discriminator 2)
+      for (x=0; x<(sizeof(logo_c[0]) / sizeof(logo_c[0][0])); x++) {
+ 216:	0905                	addi	s2,s2,1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:567 (discriminator 1)
+ 218:	0989                	addi	s3,s3,2
+ 21a:	fd691be3          	bne	s2,s6,1f0 <neorv32_aux_print_logo+0x44>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:565 (discriminator 1)
+    for (y=0; y<(sizeof(logo_c) / sizeof(logo_c[0])); y++) {
+ 21e:	0439                	addi	s0,s0,14
+ 220:	fb541fe3          	bne	s0,s5,1de <neorv32_aux_print_logo+0x32>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:581
+        }
+      }
+    }
+    neorv32_uart0_puts("\n");
+  }
+}
+ 224:	446a                	lw	s0,152(sp)
+ 226:	40fa                	lw	ra,156(sp)
+ 228:	44da                	lw	s1,148(sp)
+ 22a:	494a                	lw	s2,144(sp)
+ 22c:	49ba                	lw	s3,140(sp)
+ 22e:	4a2a                	lw	s4,136(sp)
+ 230:	4a9a                	lw	s5,132(sp)
+ 232:	4b0a                	lw	s6,128(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:579
+    neorv32_uart0_puts("\n");
+ 234:	00000597          	auipc	a1,0x0
+ 238:	5b858593          	addi	a1,a1,1464 # 7ec <__fini_array_end+0x14>
+ 23c:	fff50537          	lui	a0,0xfff50
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:581
+}
+ 240:	610d                	addi	sp,sp,160
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:579
+    neorv32_uart0_puts("\n");
+ 242:	a195                	j	6a6 <neorv32_uart_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_aux.c:581
+}
+ 244:	40fa                	lw	ra,156(sp)
+ 246:	446a                	lw	s0,152(sp)
+ 248:	44da                	lw	s1,148(sp)
+ 24a:	494a                	lw	s2,144(sp)
+ 24c:	49ba                	lw	s3,140(sp)
+ 24e:	4a2a                	lw	s4,136(sp)
+ 250:	4a9a                	lw	s5,132(sp)
+ 252:	4b0a                	lw	s6,128(sp)
+ 254:	610d                	addi	sp,sp,160
+ 256:	8082                	ret
+
+00000258 <__neorv32_rte_core>:
+__neorv32_rte_core():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:151
+/**********************************************************************//**
+ * Core of the NEORV32 RTE (first-level trap handler).
+ **************************************************************************/
+static void __attribute__((naked,aligned(4))) __neorv32_rte_core(void) {
+
+  asm volatile (
+ 258:	34011073          	csrw	mscratch,sp
+ 25c:	7119                	addi	sp,sp,-128
+ 25e:	c206                	sw	ra,4(sp)
+ 260:	340110f3          	csrrw	ra,mscratch,sp
+ 264:	c406                	sw	ra,8(sp)
+ 266:	c60e                	sw	gp,12(sp)
+ 268:	c812                	sw	tp,16(sp)
+ 26a:	ca16                	sw	t0,20(sp)
+ 26c:	cc1a                	sw	t1,24(sp)
+ 26e:	ce1e                	sw	t2,28(sp)
+ 270:	d022                	sw	s0,32(sp)
+ 272:	d226                	sw	s1,36(sp)
+ 274:	d42a                	sw	a0,40(sp)
+ 276:	d62e                	sw	a1,44(sp)
+ 278:	d832                	sw	a2,48(sp)
+ 27a:	da36                	sw	a3,52(sp)
+ 27c:	dc3a                	sw	a4,56(sp)
+ 27e:	de3e                	sw	a5,60(sp)
+ 280:	c0c2                	sw	a6,64(sp)
+ 282:	c2c6                	sw	a7,68(sp)
+ 284:	c4ca                	sw	s2,72(sp)
+ 286:	c6ce                	sw	s3,76(sp)
+ 288:	c8d2                	sw	s4,80(sp)
+ 28a:	cad6                	sw	s5,84(sp)
+ 28c:	ccda                	sw	s6,88(sp)
+ 28e:	cede                	sw	s7,92(sp)
+ 290:	d0e2                	sw	s8,96(sp)
+ 292:	d2e6                	sw	s9,100(sp)
+ 294:	d4ea                	sw	s10,104(sp)
+ 296:	d6ee                	sw	s11,108(sp)
+ 298:	d8f2                	sw	t3,112(sp)
+ 29a:	daf6                	sw	t4,116(sp)
+ 29c:	dcfa                	sw	t5,120(sp)
+ 29e:	defe                	sw	t6,124(sp)
+ 2a0:	34202573          	csrr	a0,mcause
+ 2a4:	01855593          	srli	a1,a0,0x18
+ 2a8:	01f57613          	andi	a2,a0,31
+ 2ac:	060a                	slli	a2,a2,0x2
+ 2ae:	962e                	add	a2,a2,a1
+ 2b0:	80000517          	auipc	a0,0x80000
+ 2b4:	d5050513          	addi	a0,a0,-688 # 80000000 <__neorv32_rte_vector_lut>
+ 2b8:	962a                	add	a2,a2,a0
+ 2ba:	4210                	lw	a2,0(a2)
+ 2bc:	000600e7          	jalr	a2
+ 2c0:	34202573          	csrr	a0,mcause
+ 2c4:	02054163          	bltz	a0,2e6 <__neorv32_rte_core+0x8e>
+ 2c8:	4585                	li	a1,1
+ 2ca:	00b50e63          	beq	a0,a1,2e6 <__neorv32_rte_core+0x8e>
+ 2ce:	341025f3          	csrr	a1,mepc
+ 2d2:	00458513          	addi	a0,a1,4
+ 2d6:	0005c583          	lbu	a1,0(a1)
+ 2da:	898d                	andi	a1,a1,3
+ 2dc:	15f5                	addi	a1,a1,-3
+ 2de:	c191                	beqz	a1,2e2 <__neorv32_rte_core+0x8a>
+ 2e0:	1579                	addi	a0,a0,-2
+ 2e2:	34151073          	csrw	mepc,a0
+ 2e6:	4092                	lw	ra,4(sp)
+ 2e8:	41b2                	lw	gp,12(sp)
+ 2ea:	4242                	lw	tp,16(sp)
+ 2ec:	42d2                	lw	t0,20(sp)
+ 2ee:	4362                	lw	t1,24(sp)
+ 2f0:	43f2                	lw	t2,28(sp)
+ 2f2:	5402                	lw	s0,32(sp)
+ 2f4:	5492                	lw	s1,36(sp)
+ 2f6:	5522                	lw	a0,40(sp)
+ 2f8:	55b2                	lw	a1,44(sp)
+ 2fa:	5642                	lw	a2,48(sp)
+ 2fc:	56d2                	lw	a3,52(sp)
+ 2fe:	5762                	lw	a4,56(sp)
+ 300:	57f2                	lw	a5,60(sp)
+ 302:	4806                	lw	a6,64(sp)
+ 304:	4896                	lw	a7,68(sp)
+ 306:	4926                	lw	s2,72(sp)
+ 308:	49b6                	lw	s3,76(sp)
+ 30a:	4a46                	lw	s4,80(sp)
+ 30c:	4ad6                	lw	s5,84(sp)
+ 30e:	4b66                	lw	s6,88(sp)
+ 310:	4bf6                	lw	s7,92(sp)
+ 312:	5c06                	lw	s8,96(sp)
+ 314:	5c96                	lw	s9,100(sp)
+ 316:	5d26                	lw	s10,104(sp)
+ 318:	5db6                	lw	s11,108(sp)
+ 31a:	5e46                	lw	t3,112(sp)
+ 31c:	5ed6                	lw	t4,116(sp)
+ 31e:	5f66                	lw	t5,120(sp)
+ 320:	5ff6                	lw	t6,124(sp)
+ 322:	4122                	lw	sp,8(sp)
+ 324:	30200073          	mret
+ 328:	0001                	nop
+
+0000032a <__neorv32_rte_puth>:
+__neorv32_rte_puth():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:44
+static void __neorv32_rte_puth(uint32_t num) {
+ 32a:	7179                	addi	sp,sp,-48
+ 32c:	d226                	sw	s1,36(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:47
+  const char hex[] = "0123456789ABCDEF";
+ 32e:	4645                	li	a2,17
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:44
+static void __neorv32_rte_puth(uint32_t num) {
+ 330:	84aa                	mv	s1,a0
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:47
+  const char hex[] = "0123456789ABCDEF";
+ 332:	00000597          	auipc	a1,0x0
+ 336:	4be58593          	addi	a1,a1,1214 # 7f0 <__fini_array_end+0x18>
+ 33a:	0068                	addi	a0,sp,12
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:44
+static void __neorv32_rte_puth(uint32_t num) {
+ 33c:	d606                	sw	ra,44(sp)
+ 33e:	d422                	sw	s0,40(sp)
+ 340:	d04a                	sw	s2,32(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:47
+  const char hex[] = "0123456789ABCDEF";
+ 342:	2645                	jal	6e2 <memcpy>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:49
+  if (neorv32_uart0_available() != 0) { // cannot output anything if UART0 is not implemented
+ 344:	fff50537          	lui	a0,0xfff50
+ 348:	2cd9                	jal	61e <neorv32_uart_available>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:49 (discriminator 1)
+ 34a:	c91d                	beqz	a0,380 <__neorv32_rte_puth+0x56>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:50
+    neorv32_uart_putc(NEORV32_UART0, '0');
+ 34c:	03000593          	li	a1,48
+ 350:	fff50537          	lui	a0,0xfff50
+ 354:	2691                	jal	698 <neorv32_uart_putc>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:51
+    neorv32_uart_putc(NEORV32_UART0, 'x');
+ 356:	07800593          	li	a1,120
+ 35a:	fff50537          	lui	a0,0xfff50
+ 35e:	2e2d                	jal	698 <neorv32_uart_putc>
+ 360:	4471                	li	s0,28
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:52 (discriminator 1)
+    for (i=0; i<8; i++) {
+ 362:	5971                	li	s2,-4
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:53
+      neorv32_uart_putc(NEORV32_UART0, hex[(num >> (28 - 4*i)) & 0xFu]);
+ 364:	0084d7b3          	srl	a5,s1,s0
+ 368:	8bbd                	andi	a5,a5,15
+ 36a:	02078793          	addi	a5,a5,32
+ 36e:	978a                	add	a5,a5,sp
+ 370:	fec7c583          	lbu	a1,-20(a5)
+ 374:	fff50537          	lui	a0,0xfff50
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:52 (discriminator 1)
+    for (i=0; i<8; i++) {
+ 378:	1471                	addi	s0,s0,-4
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:53
+      neorv32_uart_putc(NEORV32_UART0, hex[(num >> (28 - 4*i)) & 0xFu]);
+ 37a:	2e39                	jal	698 <neorv32_uart_putc>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:52 (discriminator 1)
+    for (i=0; i<8; i++) {
+ 37c:	ff2414e3          	bne	s0,s2,364 <__neorv32_rte_puth+0x3a>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:56
+}
+ 380:	50b2                	lw	ra,44(sp)
+ 382:	5422                	lw	s0,40(sp)
+ 384:	5492                	lw	s1,36(sp)
+ 386:	5902                	lw	s2,32(sp)
+ 388:	6145                	addi	sp,sp,48
+ 38a:	8082                	ret
+
+0000038c <__neorv32_rte_puts>:
+__neorv32_rte_puts():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:33
+static void __neorv32_rte_puts(const char *s) {
+ 38c:	1101                	addi	sp,sp,-32
+ 38e:	c62a                	sw	a0,12(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:35
+  if (neorv32_uart0_available() != 0) { // cannot output anything if UART0 is not implemented
+ 390:	fff50537          	lui	a0,0xfff50
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:33
+static void __neorv32_rte_puts(const char *s) {
+ 394:	ce06                	sw	ra,28(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:35
+  if (neorv32_uart0_available() != 0) { // cannot output anything if UART0 is not implemented
+ 396:	2461                	jal	61e <neorv32_uart_available>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:35 (discriminator 1)
+ 398:	45b2                	lw	a1,12(sp)
+ 39a:	c511                	beqz	a0,3a6 <__neorv32_rte_puts+0x1a>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:38
+}
+ 39c:	40f2                	lw	ra,28(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:36
+    neorv32_uart_puts(NEORV32_UART0, s);
+ 39e:	fff50537          	lui	a0,0xfff50
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:38
+}
+ 3a2:	6105                	addi	sp,sp,32
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:36
+    neorv32_uart_puts(NEORV32_UART0, s);
+ 3a4:	a609                	j	6a6 <neorv32_uart_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:38
+}
+ 3a6:	40f2                	lw	ra,28(sp)
+ 3a8:	6105                	addi	sp,sp,32
+ 3aa:	8082                	ret
+
+000003ac <__neorv32_rte_panic>:
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:61
+static void __neorv32_rte_panic(void) {
+ 3ac:	1141                	addi	sp,sp,-16
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:64
+  __neorv32_rte_puts(RTE_TERM_HL_ON "<NEORV32-RTE-PANIC> ");
+ 3ae:	00000517          	auipc	a0,0x0
+ 3b2:	45650513          	addi	a0,a0,1110 # 804 <__fini_array_end+0x2c>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:61
+static void __neorv32_rte_panic(void) {
+ 3b6:	c606                	sw	ra,12(sp)
+ 3b8:	c422                	sw	s0,8(sp)
+ 3ba:	c226                	sw	s1,4(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:64
+  __neorv32_rte_puts(RTE_TERM_HL_ON "<NEORV32-RTE-PANIC> ");
+ 3bc:	3fc1                	jal	38c <__neorv32_rte_puts>
+neorv32_cpu_csr_read():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:163
+ * @return Read data (uint32_t).
+ **************************************************************************/
+static inline uint32_t __attribute__ ((always_inline)) neorv32_cpu_csr_read(const int csr_id) {
+
+  uint32_t csr_data;
+  asm volatile ("csrr %[dst], %[id]" : [dst] "=r" (csr_data) : [id] "i" (csr_id));
+ 3be:	f14027f3          	csrr	a5,mhartid
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:67 (discriminator 1)
+  if (neorv32_cpu_csr_read(CSR_MHARTID) & 1U) {
+ 3c2:	8b85                	andi	a5,a5,1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:68
+    __neorv32_rte_puts("[cpu1|");
+ 3c4:	00000517          	auipc	a0,0x0
+ 3c8:	45c50513          	addi	a0,a0,1116 # 820 <__fini_array_end+0x48>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:67 (discriminator 1)
+  if (neorv32_cpu_csr_read(CSR_MHARTID) & 1U) {
+ 3cc:	e789                	bnez	a5,3d6 <__neorv32_rte_panic+0x2a>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:71
+    __neorv32_rte_puts("[cpu0|");
+ 3ce:	00000517          	auipc	a0,0x0
+ 3d2:	45e50513          	addi	a0,a0,1118 # 82c <__fini_array_end+0x54>
+ 3d6:	3f5d                	jal	38c <__neorv32_rte_puts>
+neorv32_cpu_csr_read():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:163
+ 3d8:	300027f3          	csrr	a5,mstatus
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:75 (discriminator 1)
+  if (neorv32_cpu_csr_read(CSR_MSTATUS) & (3U << CSR_MSTATUS_MPP0)) {
+ 3dc:	00b7d713          	srli	a4,a5,0xb
+ 3e0:	8b0d                	andi	a4,a4,3
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:76
+    __neorv32_rte_puts("M] "); // machine-mode
+ 3e2:	00000517          	auipc	a0,0x0
+ 3e6:	45250513          	addi	a0,a0,1106 # 834 <__fini_array_end+0x5c>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:75 (discriminator 1)
+  if (neorv32_cpu_csr_read(CSR_MSTATUS) & (3U << CSR_MSTATUS_MPP0)) {
+ 3ea:	e709                	bnez	a4,3f4 <__neorv32_rte_panic+0x48>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:79
+    __neorv32_rte_puts("U] "); // user-mode
+ 3ec:	00000517          	auipc	a0,0x0
+ 3f0:	44c50513          	addi	a0,a0,1100 # 838 <__fini_array_end+0x60>
+ 3f4:	3f61                	jal	38c <__neorv32_rte_puts>
+neorv32_cpu_csr_read():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:163
+ 3f6:	34202473          	csrr	s0,mcause
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:85
+  switch (cause) {
+ 3fa:	47ad                	li	a5,11
+ 3fc:	0287e563          	bltu	a5,s0,426 <__neorv32_rte_panic+0x7a>
+ 400:	00000717          	auipc	a4,0x0
+ 404:	79870713          	addi	a4,a4,1944 # b98 <__fini_array_end+0x3c0>
+ 408:	00241793          	slli	a5,s0,0x2
+ 40c:	97ba                	add	a5,a5,a4
+ 40e:	439c                	lw	a5,0(a5)
+ 410:	97ba                	add	a5,a5,a4
+ 412:	8782                	jr	a5
+ 414:	00000717          	auipc	a4,0x0
+ 418:	7b470713          	addi	a4,a4,1972 # bc8 <__fini_array_end+0x3f0>
+ 41c:	078a                	slli	a5,a5,0x2
+ 41e:	97ba                	add	a5,a5,a4
+ 420:	439c                	lw	a5,0(a5)
+ 422:	97ba                	add	a5,a5,a4
+ 424:	8782                	jr	a5
+ 426:	800007b7          	lui	a5,0x80000
+ 42a:	17f5                	addi	a5,a5,-3 # 7ffffffd <__neorv32_rom_size+0x7fffbffd>
+ 42c:	97a2                	add	a5,a5,s0
+ 42e:	4771                	li	a4,28
+ 430:	fef772e3          	bgeu	a4,a5,414 <__neorv32_rte_panic+0x68>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:115
+    default:                     __neorv32_rte_puts("Unknown trap cause "); __neorv32_rte_puth(cause); fatal = 1; break;
+ 434:	00000517          	auipc	a0,0x0
+ 438:	65c50513          	addi	a0,a0,1628 # a90 <__fini_array_end+0x2b8>
+ 43c:	3f81                	jal	38c <__neorv32_rte_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:115 (discriminator 1)
+ 43e:	8522                	mv	a0,s0
+ 440:	35ed                	jal	32a <__neorv32_rte_puth>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:115
+ 442:	a031                	j	44e <__neorv32_rte_panic+0xa2>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:86
+    case TRAP_CODE_I_ACCESS:     __neorv32_rte_puts("Instruction access fault"); fatal = 1; break;
+ 444:	00000517          	auipc	a0,0x0
+ 448:	3f850513          	addi	a0,a0,1016 # 83c <__fini_array_end+0x64>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:88
+    case TRAP_CODE_I_MISALIGNED: __neorv32_rte_puts("Instruction address misaligned"); fatal = 1; break;
+ 44c:	3781                	jal	38c <__neorv32_rte_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:86 (discriminator 1)
+    case TRAP_CODE_I_ACCESS:     __neorv32_rte_puts("Instruction access fault"); fatal = 1; break;
+ 44e:	4485                	li	s1,1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:119
+  __neorv32_rte_puts(" MEPC=");
+ 450:	00000517          	auipc	a0,0x0
+ 454:	65450513          	addi	a0,a0,1620 # aa4 <__fini_array_end+0x2cc>
+ 458:	3f15                	jal	38c <__neorv32_rte_puts>
+neorv32_cpu_csr_read():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:163
+ 45a:	34102573          	csrr	a0,mepc
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:120 (discriminator 1)
+  __neorv32_rte_puth(neorv32_cpu_csr_read(CSR_MEPC));
+ 45e:	35f1                	jal	32a <__neorv32_rte_puth>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:123
+  __neorv32_rte_puts(" MTVAL=");
+ 460:	00000517          	auipc	a0,0x0
+ 464:	64c50513          	addi	a0,a0,1612 # aac <__fini_array_end+0x2d4>
+ 468:	3715                	jal	38c <__neorv32_rte_puts>
+neorv32_cpu_csr_read():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:163
+ 46a:	34302573          	csrr	a0,mtval
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:124 (discriminator 1)
+  __neorv32_rte_puth(neorv32_cpu_csr_read(CSR_MTVAL));
+ 46e:	3d75                	jal	32a <__neorv32_rte_puth>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:127
+  if (((int32_t)cause) < 0) { // is interrupt
+ 470:	00045c63          	bgez	s0,488 <__neorv32_rte_panic+0xdc>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:128
+    __neorv32_rte_puts(" Disabling IRQ source");
+ 474:	00000517          	auipc	a0,0x0
+ 478:	64050513          	addi	a0,a0,1600 # ab4 <__fini_array_end+0x2dc>
+ 47c:	3f01                	jal	38c <__neorv32_rte_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:129
+    neorv32_cpu_csr_clr(CSR_MIE, 1U << (cause & 0x1fU));
+ 47e:	4785                	li	a5,1
+ 480:	008797b3          	sll	a5,a5,s0
+neorv32_cpu_csr_clr():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:200
+ * @param[in] mask Bit mask (high-active) to clear bits (uint32_t).
+ **************************************************************************/
+static inline void __attribute__ ((always_inline)) neorv32_cpu_csr_clr(const int csr_id, uint32_t mask) {
+
+  uint32_t csr_data = mask;
+  asm volatile ("csrc %[id], %[src]" :  : [id] "i" (csr_id), [src] "r" (csr_data));
+ 484:	3047b073          	csrc	mie,a5
+__neorv32_rte_panic():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:133
+  if (fatal) {
+ 488:	c889                	beqz	s1,49a <__neorv32_rte_panic_halt+0x6>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:134
+    __neorv32_rte_puts(" FATAL! Halting CPU </NEORV32-RTE-PANIC>" RTE_TERM_HL_OFF "\n");
+ 48a:	00000517          	auipc	a0,0x0
+ 48e:	64250513          	addi	a0,a0,1602 # acc <__fini_array_end+0x2f4>
+ 492:	3ded                	jal	38c <__neorv32_rte_puts>
+
+00000494 <__neorv32_rte_panic_halt>:
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:135
+    asm volatile (
+ 494:	10500073          	wfi
+ 498:	bff5                	j	494 <__neorv32_rte_panic_halt>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:144
+}
+ 49a:	4422                	lw	s0,8(sp)
+ 49c:	40b2                	lw	ra,12(sp)
+ 49e:	4492                	lw	s1,4(sp)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:143
+  __neorv32_rte_puts(" </NEORV32-RTE-PANIC>\n" RTE_TERM_HL_OFF);
+ 4a0:	00000517          	auipc	a0,0x0
+ 4a4:	65c50513          	addi	a0,a0,1628 # afc <__fini_array_end+0x324>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:144
+}
+ 4a8:	0141                	addi	sp,sp,16
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:143
+  __neorv32_rte_puts(" </NEORV32-RTE-PANIC>\n" RTE_TERM_HL_OFF);
+ 4aa:	b5cd                	j	38c <__neorv32_rte_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:87
+    case TRAP_CODE_I_ILLEGAL:    __neorv32_rte_puts("Illegal instruction"); break;
+ 4ac:	00000517          	auipc	a0,0x0
+ 4b0:	3ac50513          	addi	a0,a0,940 # 858 <__fini_array_end+0x80>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:89
+    case TRAP_CODE_BREAKPOINT:   __neorv32_rte_puts("Environment breakpoint"); break;
+ 4b4:	3de1                	jal	38c <__neorv32_rte_puts>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:84
+  uint32_t fatal = 0;
+ 4b6:	4481                	li	s1,0
+ 4b8:	bf61                	j	450 <__neorv32_rte_panic+0xa4>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:88
+    case TRAP_CODE_I_MISALIGNED: __neorv32_rte_puts("Instruction address misaligned"); fatal = 1; break;
+ 4ba:	00000517          	auipc	a0,0x0
+ 4be:	3b250513          	addi	a0,a0,946 # 86c <__fini_array_end+0x94>
+ 4c2:	b769                	j	44c <__neorv32_rte_panic+0xa0>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:89
+    case TRAP_CODE_BREAKPOINT:   __neorv32_rte_puts("Environment breakpoint"); break;
+ 4c4:	00000517          	auipc	a0,0x0
+ 4c8:	3c850513          	addi	a0,a0,968 # 88c <__fini_array_end+0xb4>
+ 4cc:	b7e5                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:90
+    case TRAP_CODE_L_MISALIGNED: __neorv32_rte_puts("Load address misaligned"); break;
+ 4ce:	00000517          	auipc	a0,0x0
+ 4d2:	3d650513          	addi	a0,a0,982 # 8a4 <__fini_array_end+0xcc>
+ 4d6:	bff9                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:91
+    case TRAP_CODE_L_ACCESS:     __neorv32_rte_puts("Load access fault"); break;
+ 4d8:	00000517          	auipc	a0,0x0
+ 4dc:	3e450513          	addi	a0,a0,996 # 8bc <__fini_array_end+0xe4>
+ 4e0:	bfd1                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:92
+    case TRAP_CODE_S_MISALIGNED: __neorv32_rte_puts("Store address misaligned"); break;
+ 4e2:	00000517          	auipc	a0,0x0
+ 4e6:	3ee50513          	addi	a0,a0,1006 # 8d0 <__fini_array_end+0xf8>
+ 4ea:	b7e9                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:93
+    case TRAP_CODE_S_ACCESS:     __neorv32_rte_puts("Store access fault"); break;
+ 4ec:	00000517          	auipc	a0,0x0
+ 4f0:	40050513          	addi	a0,a0,1024 # 8ec <__fini_array_end+0x114>
+ 4f4:	b7c1                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:94
+    case TRAP_CODE_UENV_CALL:    __neorv32_rte_puts("Environment call from U-mode"); break;
+ 4f6:	00000517          	auipc	a0,0x0
+ 4fa:	40a50513          	addi	a0,a0,1034 # 900 <__fini_array_end+0x128>
+ 4fe:	bf5d                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:95
+    case TRAP_CODE_MENV_CALL:    __neorv32_rte_puts("Environment call from M-mode"); break;
+ 500:	00000517          	auipc	a0,0x0
+ 504:	42050513          	addi	a0,a0,1056 # 920 <__fini_array_end+0x148>
+ 508:	b775                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:96
+    case TRAP_CODE_MSI:          __neorv32_rte_puts("Machine software IRQ"); break;
+ 50a:	00000517          	auipc	a0,0x0
+ 50e:	43650513          	addi	a0,a0,1078 # 940 <__fini_array_end+0x168>
+ 512:	b74d                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:97
+    case TRAP_CODE_MTI:          __neorv32_rte_puts("Machine timer IRQ"); break;
+ 514:	00000517          	auipc	a0,0x0
+ 518:	44450513          	addi	a0,a0,1092 # 958 <__fini_array_end+0x180>
+ 51c:	bf61                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:98
+    case TRAP_CODE_MEI:          __neorv32_rte_puts("Machine external IRQ"); break;
+ 51e:	00000517          	auipc	a0,0x0
+ 522:	44e50513          	addi	a0,a0,1102 # 96c <__fini_array_end+0x194>
+ 526:	b779                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:99
+    case TRAP_CODE_FIRQ_0:       __neorv32_rte_puts("FIRQ-0 (reserved)"); break;
+ 528:	00000517          	auipc	a0,0x0
+ 52c:	45c50513          	addi	a0,a0,1116 # 984 <__fini_array_end+0x1ac>
+ 530:	b751                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:100
+    case TRAP_CODE_FIRQ_1:       __neorv32_rte_puts("FIRQ-1 (CFS)"); break;
+ 532:	00000517          	auipc	a0,0x0
+ 536:	46650513          	addi	a0,a0,1126 # 998 <__fini_array_end+0x1c0>
+ 53a:	bfad                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:101
+    case TRAP_CODE_FIRQ_2:       __neorv32_rte_puts("FIRQ-2 (UART0)"); break;
+ 53c:	00000517          	auipc	a0,0x0
+ 540:	46c50513          	addi	a0,a0,1132 # 9a8 <__fini_array_end+0x1d0>
+ 544:	bf85                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:102
+    case TRAP_CODE_FIRQ_3:       __neorv32_rte_puts("FIRQ-3 (UART1)"); break;
+ 546:	00000517          	auipc	a0,0x0
+ 54a:	47250513          	addi	a0,a0,1138 # 9b8 <__fini_array_end+0x1e0>
+ 54e:	b79d                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:103
+    case TRAP_CODE_FIRQ_4:       __neorv32_rte_puts("FIRQ-4 (TWD)"); break;
+ 550:	00000517          	auipc	a0,0x0
+ 554:	47850513          	addi	a0,a0,1144 # 9c8 <__fini_array_end+0x1f0>
+ 558:	bfb1                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:104
+    case TRAP_CODE_FIRQ_5:       __neorv32_rte_puts("FIRQ-5 (TRACEBUF)"); break;
+ 55a:	00000517          	auipc	a0,0x0
+ 55e:	47e50513          	addi	a0,a0,1150 # 9d8 <__fini_array_end+0x200>
+ 562:	bf89                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:105
+    case TRAP_CODE_FIRQ_6:       __neorv32_rte_puts("FIRQ-6 (SPI)"); break;
+ 564:	00000517          	auipc	a0,0x0
+ 568:	48850513          	addi	a0,a0,1160 # 9ec <__fini_array_end+0x214>
+ 56c:	b7a1                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:106
+    case TRAP_CODE_FIRQ_7:       __neorv32_rte_puts("FIRQ-7 (TWI)"); break;
+ 56e:	00000517          	auipc	a0,0x0
+ 572:	48e50513          	addi	a0,a0,1166 # 9fc <__fini_array_end+0x224>
+ 576:	bf3d                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:107
+    case TRAP_CODE_FIRQ_8:       __neorv32_rte_puts("FIRQ-8 (GPIO)"); break;
+ 578:	00000517          	auipc	a0,0x0
+ 57c:	49450513          	addi	a0,a0,1172 # a0c <__fini_array_end+0x234>
+ 580:	bf15                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:108
+    case TRAP_CODE_FIRQ_9:       __neorv32_rte_puts("FIRQ-9 (NEOLED)"); break;
+ 582:	00000517          	auipc	a0,0x0
+ 586:	49a50513          	addi	a0,a0,1178 # a1c <__fini_array_end+0x244>
+ 58a:	b72d                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:109
+    case TRAP_CODE_FIRQ_10:      __neorv32_rte_puts("FIRQ-10 (DMA)"); break;
+ 58c:	00000517          	auipc	a0,0x0
+ 590:	4a050513          	addi	a0,a0,1184 # a2c <__fini_array_end+0x254>
+ 594:	b705                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:110
+    case TRAP_CODE_FIRQ_11:      __neorv32_rte_puts("FIRQ-11 (SDI)"); break;
+ 596:	00000517          	auipc	a0,0x0
+ 59a:	4a650513          	addi	a0,a0,1190 # a3c <__fini_array_end+0x264>
+ 59e:	bf19                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:111
+    case TRAP_CODE_FIRQ_12:      __neorv32_rte_puts("FIRQ-12 (GPTMR)"); break;
+ 5a0:	00000517          	auipc	a0,0x0
+ 5a4:	4ac50513          	addi	a0,a0,1196 # a4c <__fini_array_end+0x274>
+ 5a8:	b731                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:112
+    case TRAP_CODE_FIRQ_13:      __neorv32_rte_puts("FIRQ-13 (ONEWIRE)"); break;
+ 5aa:	00000517          	auipc	a0,0x0
+ 5ae:	4b250513          	addi	a0,a0,1202 # a5c <__fini_array_end+0x284>
+ 5b2:	b709                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:113
+    case TRAP_CODE_FIRQ_14:      __neorv32_rte_puts("FIRQ-14 (SLINK)"); break;
+ 5b4:	00000517          	auipc	a0,0x0
+ 5b8:	4bc50513          	addi	a0,a0,1212 # a70 <__fini_array_end+0x298>
+ 5bc:	bde5                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:114
+    case TRAP_CODE_FIRQ_15:      __neorv32_rte_puts("FIRQ-15 (TRNG)"); break;
+ 5be:	00000517          	auipc	a0,0x0
+ 5c2:	4c250513          	addi	a0,a0,1218 # a80 <__fini_array_end+0x2a8>
+ 5c6:	b5fd                	j	4b4 <__neorv32_rte_panic_halt+0x20>
+
+000005c8 <neorv32_rte_setup>:
+neorv32_cpu_csr_write():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:176
+  asm volatile ("csrw %[id], %[src]" :  : [id] "i" (csr_id), [src] "r" (csr_data));
+ 5c8:	6789                	lui	a5,0x2
+ 5ca:	80078793          	addi	a5,a5,-2048 # 1800 <__crt0_copy_data_src_begin+0xbc4>
+ 5ce:	30079073          	csrw	mstatus,a5
+ 5d2:	4781                	li	a5,0
+ 5d4:	30479073          	csrw	mie,a5
+neorv32_cpu_csr_read():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:163
+  asm volatile ("csrr %[dst], %[id]" : [dst] "=r" (csr_data) : [id] "i" (csr_id));
+ 5d8:	f14027f3          	csrr	a5,mhartid
+neorv32_rte_setup():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:303 (discriminator 1)
+
+  // disable all IRQ channels
+  neorv32_cpu_csr_write(CSR_MIE, 0);
+
+  // install debug handler for all trap sources (executed only on core 0)
+  if (neorv32_cpu_csr_read(CSR_MHARTID) == 0) {
+ 5dc:	e79d                	bnez	a5,60a <neorv32_rte_setup+0x42>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:305
+    for (i=0; i<32; i++) {
+      __neorv32_rte_vector_lut[0][i] = (uint32_t)(&__neorv32_rte_panic);
+ 5de:	00000697          	auipc	a3,0x0
+ 5e2:	dce68693          	addi	a3,a3,-562 # 3ac <__neorv32_rte_panic>
+ 5e6:	80000617          	auipc	a2,0x80000
+ 5ea:	a1a60613          	addi	a2,a2,-1510 # 80000000 <__neorv32_rte_vector_lut>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:304 (discriminator 1)
+    for (i=0; i<32; i++) {
+ 5ee:	02000593          	li	a1,32
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:305
+      __neorv32_rte_vector_lut[0][i] = (uint32_t)(&__neorv32_rte_panic);
+ 5f2:	00279713          	slli	a4,a5,0x2
+ 5f6:	9732                	add	a4,a4,a2
+ 5f8:	c314                	sw	a3,0(a4)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:306
+      __neorv32_rte_vector_lut[1][i] = (uint32_t)(&__neorv32_rte_panic);
+ 5fa:	02078713          	addi	a4,a5,32
+ 5fe:	070a                	slli	a4,a4,0x2
+ 600:	9732                	add	a4,a4,a2
+ 602:	c314                	sw	a3,0(a4)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:304 (discriminator 3)
+    for (i=0; i<32; i++) {
+ 604:	0785                	addi	a5,a5,1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:304 (discriminator 1)
+ 606:	feb796e3          	bne	a5,a1,5f2 <neorv32_rte_setup+0x2a>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:309
+    }
+  }
+  asm volatile ("fence"); // flush vector table to main memory
+ 60a:	0ff0000f          	fence
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:312
+
+  // configure trap handler base address (direct mode)
+  neorv32_cpu_csr_write(CSR_MTVEC, (uint32_t)(&__neorv32_rte_core) & 0xfffffffcU);
+ 60e:	00000797          	auipc	a5,0x0
+ 612:	c4a78793          	addi	a5,a5,-950 # 258 <__neorv32_rte_core>
+ 616:	9bf1                	andi	a5,a5,-4
+neorv32_cpu_csr_write():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_cpu.h:176
+  asm volatile ("csrw %[id], %[src]" :  : [id] "i" (csr_id), [src] "r" (csr_data));
+ 618:	30579073          	csrw	mtvec,a5
+neorv32_rte_setup():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_rte.c:313
+}
+ 61c:	8082                	ret
+
+0000061e <neorv32_uart_available>:
+neorv32_uart_available():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:26
+ * @param[in,out] uartx UART hardware struct.
+ * @return 0 if UART0/1 was not synthesized, non-zero if UART0/1 is available.
+ **************************************************************************/
+int neorv32_uart_available(neorv32_uart_t *uartx) {
+
+  if (uartx == NEORV32_UART0) {
+ 61e:	fff50737          	lui	a4,0xfff50
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:24
+int neorv32_uart_available(neorv32_uart_t *uartx) {
+ 622:	87aa                	mv	a5,a0
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:26
+  if (uartx == NEORV32_UART0) {
+ 624:	00e51863          	bne	a0,a4,634 <neorv32_uart_available+0x16>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:27
+    return (int)(NEORV32_SYSINFO->SOC & (1U << SYSINFO_SOC_IO_UART0));
+ 628:	7781                	lui	a5,0xfffe0
+ 62a:	4788                	lw	a0,8(a5)
+ 62c:	000207b7          	lui	a5,0x20
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:30
+  }
+  else if (uartx == NEORV32_UART1) {
+    return (int)(NEORV32_SYSINFO->SOC & (1U << SYSINFO_SOC_IO_UART1));
+ 630:	8d7d                	and	a0,a0,a5
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:35
+  }
+  else {
+    return 0;
+  }
+}
+ 632:	8082                	ret
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:29
+  else if (uartx == NEORV32_UART1) {
+ 634:	fff60737          	lui	a4,0xfff60
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:33
+    return 0;
+ 638:	4501                	li	a0,0
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:29
+  else if (uartx == NEORV32_UART1) {
+ 63a:	fee79ce3          	bne	a5,a4,632 <neorv32_uart_available+0x14>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:30
+    return (int)(NEORV32_SYSINFO->SOC & (1U << SYSINFO_SOC_IO_UART1));
+ 63e:	7781                	lui	a5,0xfffe0
+ 640:	4788                	lw	a0,8(a5)
+ 642:	020007b7          	lui	a5,0x2000
+ 646:	b7ed                	j	630 <neorv32_uart_available+0x12>
+
+00000648 <neorv32_uart_setup>:
+neorv32_sysinfo_clockspeed():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_sysinfo.h:178
+/**********************************************************************//**
+ * Get current processor clock frequency.
+ * @return Clock frequency in Hz.
+ **************************************************************************/
+static inline uint32_t __attribute__ ((always_inline)) neorv32_sysinfo_clockspeed(void) {
+  return NEORV32_SYSINFO->CLK;
+ 648:	7781                	lui	a5,0xfffe0
+neorv32_uart_setup():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:49
+void neorv32_uart_setup(neorv32_uart_t *uartx, uint32_t baud, int rx_irq, int tx_irq) {
+
+  uint32_t prsc_sel = 0, baud_div = 0;
+
+  // reset
+  uartx->CTRL = 0;
+ 64a:	00052023          	sw	zero,0(a0)
+neorv32_sysinfo_clockspeed():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_sysinfo.h:178
+ 64e:	4398                	lw	a4,0(a5)
+neorv32_uart_setup():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:54
+
+  // raw clock prescaler
+  uint32_t clock = neorv32_sysinfo_clockspeed(); // system clock in Hz
+#ifndef MAKE_BOOTLOADER // use div instructions / library functions
+  baud_div = clock / (2*baud);
+ 650:	0586                	slli	a1,a1,0x1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:46
+  uint32_t prsc_sel = 0, baud_div = 0;
+ 652:	4781                	li	a5,0
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:54
+  baud_div = clock / (2*baud);
+ 654:	02b75733          	divu	a4,a4,a1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:63
+    baud_div++;
+  }
+#endif
+
+  // find baud prescaler
+  while (baud_div >= (1U << 10)) {
+ 658:	3ff00813          	li	a6,1023
+ 65c:	02e86563          	bltu	a6,a4,686 <neorv32_uart_setup+0x3e>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:72
+    else {
+      baud_div >>= 1;
+    }
+    prsc_sel++;
+  }
+  uartx->BAUD = ((prsc_sel & 7U) << 16) | (baud_div & 0x3ffU);
+ 660:	07c2                	slli	a5,a5,0x10
+ 662:	000705b7          	lui	a1,0x70
+ 666:	8fed                	and	a5,a5,a1
+ 668:	8fd9                	or	a5,a5,a4
+ 66a:	c15c                	sw	a5,4(a0)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:78
+
+  // setup configuration
+  uint32_t tmp = 0;
+  tmp |= (uint32_t)(1U     & 1U) << UART_CTRL_RX_EN;       // enable receiver
+  tmp |= (uint32_t)(1U     & 1U) << UART_CTRL_TX_EN;       // enable transmitter
+  tmp |= (uint32_t)(rx_irq & 3U) << UART_CTRL_RX_IRQ_SEL0; // RX interrupt trigger
+ 66c:	0642                	slli	a2,a2,0x10
+ 66e:	000307b7          	lui	a5,0x30
+ 672:	8e7d                	and	a2,a2,a5
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:79
+  tmp |= (uint32_t)(tx_irq & 3U) << UART_CTRL_TX_IRQ_SEL0; // TX interrupt trigger
+ 674:	06ca                	slli	a3,a3,0x12
+ 676:	000c07b7          	lui	a5,0xc0
+ 67a:	8efd                	and	a3,a3,a5
+ 67c:	8e55                	or	a2,a2,a3
+ 67e:	00366613          	ori	a2,a2,3
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:95
+  if (((uint32_t)uartx) == NEORV32_UART1_BASE) {
+    tmp |= 1U << UART_CTRL_TX_SIM_EN;
+  }
+#endif
+
+  uartx->CTRL = tmp;
+ 682:	c110                	sw	a2,0(a0)
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:96
+}
+ 684:	8082                	ret
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:64
+    if ((prsc_sel == 2) || (prsc_sel == 4)) {
+ 686:	ffe78593          	addi	a1,a5,-2 # bfffe <__neorv32_rom_size+0xbbffe>
+ 68a:	99f5                	andi	a1,a1,-3
+ 68c:	e581                	bnez	a1,694 <neorv32_uart_setup+0x4c>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:65
+      baud_div >>= 3;
+ 68e:	830d                	srli	a4,a4,0x3
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:70
+    prsc_sel++;
+ 690:	0785                	addi	a5,a5,1
+ 692:	b7e9                	j	65c <neorv32_uart_setup+0x14>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:68
+      baud_div >>= 1;
+ 694:	8305                	srli	a4,a4,0x1
+ 696:	bfed                	j	690 <neorv32_uart_setup+0x48>
+
+00000698 <neorv32_uart_putc>:
+neorv32_uart_tx_full():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_uart.h:151
+ * Check if free space left in TX FIFO.
+ * @param[in,out] uartx UART hardware struct.
+ * @return Non-zero if TX FIFO is full, zero if free space left.
+ **************************************************************************/
+static inline int __attribute__((always_inline)) neorv32_uart_tx_full(neorv32_uart_t *uartx) {
+  return (int)((uartx->CTRL >> UART_CTRL_TX_FULL) & 1U);
+ 698:	411c                	lw	a5,0(a0)
+neorv32_uart_putc():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:106 (discriminator 1)
+ * @param[in,out] uartx UART hardware struct.
+ * @param[in] c Char to be send.
+ **************************************************************************/
+void neorv32_uart_putc(neorv32_uart_t *uartx, char c) {
+
+  while (neorv32_uart_tx_full(uartx));
+ 69a:	01179713          	slli	a4,a5,0x11
+ 69e:	fe074de3          	bltz	a4,698 <neorv32_uart_putc>
+neorv32_uart_tx_put():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/include/neorv32_uart.h:169
+ * Put char to TX FIFO.
+ * @note Non-blocking function.
+ * @param[in,out] uartx UART hardware struct.
+ **************************************************************************/
+static inline void __attribute__((always_inline)) neorv32_uart_tx_put(neorv32_uart_t *uartx, char data) {
+  uartx->DATA = (uint32_t)data;
+ 6a2:	c50c                	sw	a1,8(a0)
+neorv32_uart_putc():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:108
+  neorv32_uart_tx_put(uartx, c);
+}
+ 6a4:	8082                	ret
+
+000006a6 <neorv32_uart_puts>:
+neorv32_uart_puts():
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:129
+ * Newline (LF) line breaks are automatically converted to CR-LF.
+ * @note Blocking function.
+ * @param[in,out] uartx UART hardware struct.
+ * @param[in] s Pointer to string.
+ **************************************************************************/
+void neorv32_uart_puts(neorv32_uart_t *uartx, const char *s) {
+ 6a6:	1101                	addi	sp,sp,-32
+ 6a8:	cc22                	sw	s0,24(sp)
+ 6aa:	ca26                	sw	s1,20(sp)
+ 6ac:	c64e                	sw	s3,12(sp)
+ 6ae:	ce06                	sw	ra,28(sp)
+ 6b0:	c84a                	sw	s2,16(sp)
+ 6b2:	84aa                	mv	s1,a0
+ 6b4:	842e                	mv	s0,a1
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:133
+
+  char c = 0;
+  while ((c = *s++)) {
+    if (c == '\n') {
+ 6b6:	49a9                	li	s3,10
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:132
+  while ((c = *s++)) {
+ 6b8:	00044903          	lbu	s2,0(s0)
+ 6bc:	0405                	addi	s0,s0,1
+ 6be:	00091963          	bnez	s2,6d0 <neorv32_uart_puts+0x2a>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:138
+      neorv32_uart_putc(uartx, '\r');
+    }
+    neorv32_uart_putc(uartx, c);
+  }
+}
+ 6c2:	40f2                	lw	ra,28(sp)
+ 6c4:	4462                	lw	s0,24(sp)
+ 6c6:	44d2                	lw	s1,20(sp)
+ 6c8:	4942                	lw	s2,16(sp)
+ 6ca:	49b2                	lw	s3,12(sp)
+ 6cc:	6105                	addi	sp,sp,32
+ 6ce:	8082                	ret
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:133
+    if (c == '\n') {
+ 6d0:	01391563          	bne	s2,s3,6da <neorv32_uart_puts+0x34>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:134
+      neorv32_uart_putc(uartx, '\r');
+ 6d4:	45b5                	li	a1,13
+ 6d6:	8526                	mv	a0,s1
+ 6d8:	37c1                	jal	698 <neorv32_uart_putc>
+/tmp/neorv32/sw/example/hello_world/../../../sw/lib/source/neorv32_uart.c:136
+    neorv32_uart_putc(uartx, c);
+ 6da:	85ca                	mv	a1,s2
+ 6dc:	8526                	mv	a0,s1
+ 6de:	3f6d                	jal	698 <neorv32_uart_putc>
+ 6e0:	bfe1                	j	6b8 <neorv32_uart_puts+0x12>
+
+000006e2 <memcpy>:
+memcpy():
+ 6e2:	00a5c7b3          	xor	a5,a1,a0
+ 6e6:	8b8d                	andi	a5,a5,3
+ 6e8:	00c508b3          	add	a7,a0,a2
+ 6ec:	e7e9                	bnez	a5,7b6 <memcpy+0xd4>
+ 6ee:	470d                	li	a4,3
+ 6f0:	0cc77363          	bgeu	a4,a2,7b6 <memcpy+0xd4>
+ 6f4:	00357693          	andi	a3,a0,3
+ 6f8:	872a                	mv	a4,a0
+ 6fa:	ead9                	bnez	a3,790 <memcpy+0xae>
+ 6fc:	ffc8f613          	andi	a2,a7,-4
+ 700:	40e60833          	sub	a6,a2,a4
+ 704:	02000693          	li	a3,32
+ 708:	0306c863          	blt	a3,a6,738 <memcpy+0x56>
+ 70c:	86ae                	mv	a3,a1
+ 70e:	87ba                	mv	a5,a4
+ 710:	02c77163          	bgeu	a4,a2,732 <memcpy+0x50>
+ 714:	0006a803          	lw	a6,0(a3)
+ 718:	0791                	addi	a5,a5,4
+ 71a:	0691                	addi	a3,a3,4
+ 71c:	ff07ae23          	sw	a6,-4(a5)
+ 720:	fec7eae3          	bltu	a5,a2,714 <memcpy+0x32>
+ 724:	167d                	addi	a2,a2,-1
+ 726:	8e19                	sub	a2,a2,a4
+ 728:	9a71                	andi	a2,a2,-4
+ 72a:	0591                	addi	a1,a1,4 # 70004 <__neorv32_rom_size+0x6c004>
+ 72c:	0711                	addi	a4,a4,4 # fff60004 <__crt0_stack_top+0x7ff5e004>
+ 72e:	95b2                	add	a1,a1,a2
+ 730:	9732                	add	a4,a4,a2
+ 732:	09176563          	bltu	a4,a7,7bc <memcpy+0xda>
+ 736:	8082                	ret
+ 738:	519c                	lw	a5,32(a1)
+ 73a:	0005a383          	lw	t2,0(a1)
+ 73e:	0045a283          	lw	t0,4(a1)
+ 742:	0085af83          	lw	t6,8(a1)
+ 746:	00c5af03          	lw	t5,12(a1)
+ 74a:	0105ae83          	lw	t4,16(a1)
+ 74e:	0145ae03          	lw	t3,20(a1)
+ 752:	0185a303          	lw	t1,24(a1)
+ 756:	01c5a803          	lw	a6,28(a1)
+ 75a:	02470713          	addi	a4,a4,36
+ 75e:	fef72e23          	sw	a5,-4(a4)
+ 762:	fc772e23          	sw	t2,-36(a4)
+ 766:	40e607b3          	sub	a5,a2,a4
+ 76a:	fe572023          	sw	t0,-32(a4)
+ 76e:	fff72223          	sw	t6,-28(a4)
+ 772:	ffe72423          	sw	t5,-24(a4)
+ 776:	ffd72623          	sw	t4,-20(a4)
+ 77a:	ffc72823          	sw	t3,-16(a4)
+ 77e:	fe672a23          	sw	t1,-12(a4)
+ 782:	ff072c23          	sw	a6,-8(a4)
+ 786:	02458593          	addi	a1,a1,36
+ 78a:	faf6c7e3          	blt	a3,a5,738 <memcpy+0x56>
+ 78e:	bfbd                	j	70c <memcpy+0x2a>
+ 790:	0005c683          	lbu	a3,0(a1)
+ 794:	0705                	addi	a4,a4,1
+ 796:	00377793          	andi	a5,a4,3
+ 79a:	fed70fa3          	sb	a3,-1(a4)
+ 79e:	0585                	addi	a1,a1,1
+ 7a0:	dfb1                	beqz	a5,6fc <memcpy+0x1a>
+ 7a2:	0005c683          	lbu	a3,0(a1)
+ 7a6:	0705                	addi	a4,a4,1
+ 7a8:	00377793          	andi	a5,a4,3
+ 7ac:	fed70fa3          	sb	a3,-1(a4)
+ 7b0:	0585                	addi	a1,a1,1
+ 7b2:	fff9                	bnez	a5,790 <memcpy+0xae>
+ 7b4:	b7a1                	j	6fc <memcpy+0x1a>
+ 7b6:	872a                	mv	a4,a0
+ 7b8:	01157e63          	bgeu	a0,a7,7d4 <memcpy+0xf2>
+ 7bc:	40e887b3          	sub	a5,a7,a4
+ 7c0:	97ae                	add	a5,a5,a1
+ 7c2:	0005c683          	lbu	a3,0(a1)
+ 7c6:	0585                	addi	a1,a1,1
+ 7c8:	0705                	addi	a4,a4,1
+ 7ca:	fed70fa3          	sb	a3,-1(a4)
+ 7ce:	feb79ae3          	bne	a5,a1,7c2 <memcpy+0xe0>
+ 7d2:	8082                	ret
+ 7d4:	8082                	ret
+	...

@@ -1,0 +1,28 @@
+name: NEORV32 Simulation
+
+on:
+  push:
+    paths:
+      - 'neorv32/*.vhd'
+      - 'neorv32/action.sh'
+      - '.github/workflows/neorv32-simulation.yml'
+  pull_request:
+    paths:
+      - 'neorv32/*.vhd'
+      - 'neorv32/action.sh'
+      - '.github/workflows/neorv32-simulation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run NEORV32 simulation
+        run: bash neorv32/action.sh
